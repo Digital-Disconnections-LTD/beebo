@@ -1,0 +1,29 @@
+Beebo
+Copyright 2026 Digital Disconnections LTD
+Licensed under the Apache License, Version 2.0.
+
+Beebo adapts the Swift engine, audio and interface code from Whistle Core ML.
+The app adds Mac controls, audio routing, meeting captions, streaming,
+history, formatting, and file workflows. It includes the mixed CQ v2 weights.
+https://github.com/Digital-Disconnections-LTD/whistle-coreml
+https://huggingface.co/Xananthium/whistle-coreml
+
+Whistle Core ML
+Independent conversion and Swift examples by Digital Disconnections LTD, 2026.
+
+Whistle model and original weights by Cactus Compute, Inc.
+https://huggingface.co/Cactus-Compute/whistle/tree/88cb00eeb8928ddbcd410b491584f938ba030b07
+https://github.com/cactus-compute/cactus
+Distributed under the Apache License, Version 2.0. The original Whistle
+archive was converted to Core ML encoder and decoder programs. The original
+mixed CQ codes are retained in the CQ version. The other exports change
+storage precision or re-quantize selected weights. These are independent
+conversions. Cactus Compute has not endorsed the release.
+
+PyTorch port, tokenizer and weight mapping by mrfakename, Apache License 2.0
+https://huggingface.co/mrfakename/whistle-ONNX/tree/14fc92cb09ad5c271fe9a4ec4be70274790050d2/scripts
+The Swift front end and decoding logic follow that reference implementation.
+Conversion sources and evaluation credits are available in Whistle Core ML.
+
+The Digital Disconnections name and Beebo artwork identify the publisher.
+The Apache License does not grant trademark rights.

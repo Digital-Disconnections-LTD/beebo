@@ -1,0 +1,516 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0A8EDBB343C05F5747380B87 /* MicrophoneDevice.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C806E26A656BD6F7F7EB3FE /* MicrophoneDevice.swift */; };
+		1C8D792302A4B4B9F95E3D0B /* Preferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = 917068E1CAA14F6992FC7612 /* Preferences.swift */; };
+		22131FD263DA94498E642FF3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 68A26831C2BC58B5368CE1DF /* Assets.xcassets */; };
+		22DC5AAA60755559576FDC6C /* Whistle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5437658F465ECF8F65462AE9 /* Whistle.swift */; };
+		27B0396F4B7DAB41A31E39C9 /* Encoder.mlpackage in Sources */ = {isa = PBXBuildFile; fileRef = B9359F7954EADAF7918FC3A0 /* Encoder.mlpackage */; };
+		2C7C9A940D75389A613762D8 /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = 174A389F22CADC0AFDAA0079 /* LICENSE */; };
+		2CE94AED6721F3B4C61F77B6 /* Meetings.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6EC023FDE4465B5AC8DE1DA /* Meetings.swift */; };
+		3FE6C0BDB57826ED13C7C359 /* ShortcutSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE334E603ADD3D71E5C51C6D /* ShortcutSettingsView.swift */; };
+		424E09876D5D9973802ABBCB /* ShortcutRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECC73946FD61A6D8072DBD0D /* ShortcutRecorder.swift */; };
+		428748B5D6767F74A1DE4FAE /* TextTools.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24515E3F49BBB891A18E3361 /* TextTools.swift */; };
+		436BC1EABC15320A7B014676 /* ShortcutChord.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA8B46044D64B3D3FDCD62F6 /* ShortcutChord.swift */; };
+		6A9DA70649A8FB40671DEF27 /* WritingSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B16E719185868839243A7BA /* WritingSheet.swift */; };
+		6CC14E4B2A3663B2CB6EC531 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 1FAECD1AEEFD09492DCC7404 /* PrivacyInfo.xcprivacy */; };
+		74E8F949299A659B9845EBBB /* GlobalShortcut.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E19C1F64290EFCB7570CDEF /* GlobalShortcut.swift */; };
+		7EDF78D5F8CFE88C3CBBC60C /* DictationPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BF84BBD8DAB5A5A73D59100 /* DictationPanel.swift */; };
+		8126BEFAE4BA0F039E31313F /* Waveform.swift in Sources */ = {isa = PBXBuildFile; fileRef = E41FEC7D2CC0438289D125F2 /* Waveform.swift */; };
+		834C123A5B9C8CE7917A197F /* Decoder.mlpackage in Sources */ = {isa = PBXBuildFile; fileRef = 1DE1530AD661CF03E88E4381 /* Decoder.mlpackage */; };
+		90639916D7456C6E5555641A /* AudioFileStream.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CCAF6BEA7AF71011558B2EC /* AudioFileStream.swift */; };
+		964A5648B46F4AE154FF81E9 /* BeeboApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E7E6CD741B8418F6741B9BF /* BeeboApp.swift */; };
+		9BB94E8FFF4F6ADD39C0CC3F /* Audio.swift in Sources */ = {isa = PBXBuildFile; fileRef = 146356B4CB269C9CEA48FCB6 /* Audio.swift */; };
+		9CD13B7B40422851BB868125 /* mel.f32 in Resources */ = {isa = PBXBuildFile; fileRef = 95D27B81DF8239A5BD8ADCCF /* mel.f32 */; };
+		B2F7778F5953997C9ED35F79 /* engrams.cq2 in Resources */ = {isa = PBXBuildFile; fileRef = D803F4B98E35905FFEB40278 /* engrams.cq2 */; };
+		CBD7E99699BF6CB407726A47 /* TranscriptFormat.swift in Sources */ = {isa = PBXBuildFile; fileRef = BED6366719D2B53ADB93E2A7 /* TranscriptFormat.swift */; };
+		CFBD08D8B0443489738CA698 /* NOTICE in Resources */ = {isa = PBXBuildFile; fileRef = 70DBF5FCEC953128D1F1F8B7 /* NOTICE */; };
+		DE2ABB68D2B67E6065240B25 /* Recorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 318801C71A713B9C52581B00 /* Recorder.swift */; };
+		E103869F57F4EFD14441F9CF /* CarbonShortcut.swift in Sources */ = {isa = PBXBuildFile; fileRef = 811561BE4037663C2970E7C7 /* CarbonShortcut.swift */; };
+		E3FB22765E86B2D7C7C4FABF /* TranscriptHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BD66FD2038455BB5E1A4684 /* TranscriptHistory.swift */; };
+		E778B6F2EEF75947AF619C30 /* Workspace.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E328977F4BB00FF46410C51 /* Workspace.swift */; };
+		E8EB34D849F297270FE047E3 /* PasteDelivery.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BD239FF560DF2AFDAC85883 /* PasteDelivery.swift */; };
+		EC0154FEE7A74B8B259EED5F /* tokenizer.json in Resources */ = {isa = PBXBuildFile; fileRef = F696BE059B1E80249F075607 /* tokenizer.json */; };
+		F4C7567487BB4D5487492ECF /* LibraryViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 083427F94F04B46D40B93F17 /* LibraryViews.swift */; };
+		F97D304FC66D2FFA1BCEB44F /* Studio.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1E6BBA9BFF4AD71C0232EA7 /* Studio.swift */; };
+		F98BA889272A44B61A12FC61 /* MicrophonePicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD0FCF14F7E6FC94FAA2055A /* MicrophonePicker.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		083427F94F04B46D40B93F17 /* LibraryViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryViews.swift; sourceTree = "<group>"; };
+		0C806E26A656BD6F7F7EB3FE /* MicrophoneDevice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MicrophoneDevice.swift; sourceTree = "<group>"; };
+		0CCAF6BEA7AF71011558B2EC /* AudioFileStream.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioFileStream.swift; sourceTree = "<group>"; };
+		0E7E6CD741B8418F6741B9BF /* BeeboApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BeeboApp.swift; sourceTree = "<group>"; };
+		146356B4CB269C9CEA48FCB6 /* Audio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audio.swift; sourceTree = "<group>"; };
+		174A389F22CADC0AFDAA0079 /* LICENSE */ = {isa = PBXFileReference; path = LICENSE; sourceTree = "<group>"; };
+		1BF84BBD8DAB5A5A73D59100 /* DictationPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DictationPanel.swift; sourceTree = "<group>"; };
+		1DE1530AD661CF03E88E4381 /* Decoder.mlpackage */ = {isa = PBXFileReference; path = Decoder.mlpackage; sourceTree = "<group>"; };
+		1FAECD1AEEFD09492DCC7404 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		24515E3F49BBB891A18E3361 /* TextTools.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextTools.swift; sourceTree = "<group>"; };
+		2B16E719185868839243A7BA /* WritingSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WritingSheet.swift; sourceTree = "<group>"; };
+		2E19C1F64290EFCB7570CDEF /* GlobalShortcut.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlobalShortcut.swift; sourceTree = "<group>"; };
+		318801C71A713B9C52581B00 /* Recorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Recorder.swift; sourceTree = "<group>"; };
+		4BD66FD2038455BB5E1A4684 /* TranscriptHistory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptHistory.swift; sourceTree = "<group>"; };
+		5437658F465ECF8F65462AE9 /* Whistle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Whistle.swift; sourceTree = "<group>"; };
+		68A26831C2BC58B5368CE1DF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		70DBF5FCEC953128D1F1F8B7 /* NOTICE */ = {isa = PBXFileReference; path = NOTICE; sourceTree = "<group>"; };
+		811561BE4037663C2970E7C7 /* CarbonShortcut.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarbonShortcut.swift; sourceTree = "<group>"; };
+		8E328977F4BB00FF46410C51 /* Workspace.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Workspace.swift; sourceTree = "<group>"; };
+		917068E1CAA14F6992FC7612 /* Preferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Preferences.swift; sourceTree = "<group>"; };
+		95D27B81DF8239A5BD8ADCCF /* mel.f32 */ = {isa = PBXFileReference; path = mel.f32; sourceTree = "<group>"; };
+		97B7BF3C9E02AEAA8B8E7107 /* Beebo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Beebo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9BD239FF560DF2AFDAC85883 /* PasteDelivery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasteDelivery.swift; sourceTree = "<group>"; };
+		B6EC023FDE4465B5AC8DE1DA /* Meetings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Meetings.swift; sourceTree = "<group>"; };
+		B9359F7954EADAF7918FC3A0 /* Encoder.mlpackage */ = {isa = PBXFileReference; path = Encoder.mlpackage; sourceTree = "<group>"; };
+		BA8B46044D64B3D3FDCD62F6 /* ShortcutChord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShortcutChord.swift; sourceTree = "<group>"; };
+		BED6366719D2B53ADB93E2A7 /* TranscriptFormat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptFormat.swift; sourceTree = "<group>"; };
+		D803F4B98E35905FFEB40278 /* engrams.cq2 */ = {isa = PBXFileReference; path = engrams.cq2; sourceTree = "<group>"; };
+		E41FEC7D2CC0438289D125F2 /* Waveform.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Waveform.swift; sourceTree = "<group>"; };
+		ECC73946FD61A6D8072DBD0D /* ShortcutRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShortcutRecorder.swift; sourceTree = "<group>"; };
+		F1E6BBA9BFF4AD71C0232EA7 /* Studio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Studio.swift; sourceTree = "<group>"; };
+		F696BE059B1E80249F075607 /* tokenizer.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = tokenizer.json; sourceTree = "<group>"; };
+		FD0FCF14F7E6FC94FAA2055A /* MicrophonePicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MicrophonePicker.swift; sourceTree = "<group>"; };
+		FE334E603ADD3D71E5C51C6D /* ShortcutSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShortcutSettingsView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		173C168AA272E70EBA8E1D72 /* Delivery */ = {
+			isa = PBXGroup;
+			children = (
+				9BD239FF560DF2AFDAC85883 /* PasteDelivery.swift */,
+			);
+			path = Delivery;
+			sourceTree = "<group>";
+		};
+		40BD159B34549C857EBC3949 /* Export */ = {
+			isa = PBXGroup;
+			children = (
+				BED6366719D2B53ADB93E2A7 /* TranscriptFormat.swift */,
+			);
+			path = Export;
+			sourceTree = "<group>";
+		};
+		458FACE3A5D3B83EB8A33D86 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				97B7BF3C9E02AEAA8B8E7107 /* Beebo.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		54C6B11E7215CBCB85A56BA2 /* TextTools */ = {
+			isa = PBXGroup;
+			children = (
+				24515E3F49BBB891A18E3361 /* TextTools.swift */,
+			);
+			path = TextTools;
+			sourceTree = "<group>";
+		};
+		6E71BDB59F6137DDA54CB7D0 /* Devices */ = {
+			isa = PBXGroup;
+			children = (
+				0C806E26A656BD6F7F7EB3FE /* MicrophoneDevice.swift */,
+				FD0FCF14F7E6FC94FAA2055A /* MicrophonePicker.swift */,
+			);
+			path = Devices;
+			sourceTree = "<group>";
+		};
+		7422FFBB1E71BEAC17DE7E76 = {
+			isa = PBXGroup;
+			children = (
+				68A26831C2BC58B5368CE1DF /* Assets.xcassets */,
+				174A389F22CADC0AFDAA0079 /* LICENSE */,
+				70DBF5FCEC953128D1F1F8B7 /* NOTICE */,
+				1FAECD1AEEFD09492DCC7404 /* PrivacyInfo.xcprivacy */,
+				7CA9DC9384D1C4CDDD1E73E9 /* App */,
+				7A0F67C5605E5D3F20E5DDDA /* Engine */,
+				A6C1CEC69658521991B6F4B0 /* Models */,
+				458FACE3A5D3B83EB8A33D86 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7A0F67C5605E5D3F20E5DDDA /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				146356B4CB269C9CEA48FCB6 /* Audio.swift */,
+				318801C71A713B9C52581B00 /* Recorder.swift */,
+				E41FEC7D2CC0438289D125F2 /* Waveform.swift */,
+				5437658F465ECF8F65462AE9 /* Whistle.swift */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		7CA9DC9384D1C4CDDD1E73E9 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				0CCAF6BEA7AF71011558B2EC /* AudioFileStream.swift */,
+				0E7E6CD741B8418F6741B9BF /* BeeboApp.swift */,
+				1BF84BBD8DAB5A5A73D59100 /* DictationPanel.swift */,
+				083427F94F04B46D40B93F17 /* LibraryViews.swift */,
+				B6EC023FDE4465B5AC8DE1DA /* Meetings.swift */,
+				917068E1CAA14F6992FC7612 /* Preferences.swift */,
+				F1E6BBA9BFF4AD71C0232EA7 /* Studio.swift */,
+				8E328977F4BB00FF46410C51 /* Workspace.swift */,
+				2B16E719185868839243A7BA /* WritingSheet.swift */,
+				173C168AA272E70EBA8E1D72 /* Delivery */,
+				6E71BDB59F6137DDA54CB7D0 /* Devices */,
+				40BD159B34549C857EBC3949 /* Export */,
+				CC00FBAEFF350C6316CF0B0B /* History */,
+				8E8B1B51747B54BC46CAD70B /* Shortcuts */,
+				54C6B11E7215CBCB85A56BA2 /* TextTools */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		8E8B1B51747B54BC46CAD70B /* Shortcuts */ = {
+			isa = PBXGroup;
+			children = (
+				811561BE4037663C2970E7C7 /* CarbonShortcut.swift */,
+				2E19C1F64290EFCB7570CDEF /* GlobalShortcut.swift */,
+				BA8B46044D64B3D3FDCD62F6 /* ShortcutChord.swift */,
+				ECC73946FD61A6D8072DBD0D /* ShortcutRecorder.swift */,
+				FE334E603ADD3D71E5C51C6D /* ShortcutSettingsView.swift */,
+			);
+			path = Shortcuts;
+			sourceTree = "<group>";
+		};
+		A6C1CEC69658521991B6F4B0 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				1DE1530AD661CF03E88E4381 /* Decoder.mlpackage */,
+				B9359F7954EADAF7918FC3A0 /* Encoder.mlpackage */,
+				D803F4B98E35905FFEB40278 /* engrams.cq2 */,
+				95D27B81DF8239A5BD8ADCCF /* mel.f32 */,
+				F696BE059B1E80249F075607 /* tokenizer.json */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		CC00FBAEFF350C6316CF0B0B /* History */ = {
+			isa = PBXGroup;
+			children = (
+				4BD66FD2038455BB5E1A4684 /* TranscriptHistory.swift */,
+			);
+			path = History;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CE915CF6389FF1FC298B1FD8 /* Beebo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 17DE5BE763C38DDA5E2DE744 /* Build configuration list for PBXNativeTarget "Beebo" */;
+			buildPhases = (
+				A9F24A598EDE59AD06A2FDCA /* Sources */,
+				19601F9930210F5EB87BFE01 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Beebo;
+			packageProductDependencies = (
+			);
+			productName = Beebo;
+			productReference = 97B7BF3C9E02AEAA8B8E7107 /* Beebo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EA0EB463DD6199B0402FE785 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					CE915CF6389FF1FC298B1FD8 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = F2749E9911385CCFCA81AC8B /* Build configuration list for PBXProject "Beebo" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 7422FFBB1E71BEAC17DE7E76;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 458FACE3A5D3B83EB8A33D86 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CE915CF6389FF1FC298B1FD8 /* Beebo */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		19601F9930210F5EB87BFE01 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				22131FD263DA94498E642FF3 /* Assets.xcassets in Resources */,
+				2C7C9A940D75389A613762D8 /* LICENSE in Resources */,
+				CFBD08D8B0443489738CA698 /* NOTICE in Resources */,
+				6CC14E4B2A3663B2CB6EC531 /* PrivacyInfo.xcprivacy in Resources */,
+				B2F7778F5953997C9ED35F79 /* engrams.cq2 in Resources */,
+				9CD13B7B40422851BB868125 /* mel.f32 in Resources */,
+				EC0154FEE7A74B8B259EED5F /* tokenizer.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A9F24A598EDE59AD06A2FDCA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9BB94E8FFF4F6ADD39C0CC3F /* Audio.swift in Sources */,
+				90639916D7456C6E5555641A /* AudioFileStream.swift in Sources */,
+				964A5648B46F4AE154FF81E9 /* BeeboApp.swift in Sources */,
+				E103869F57F4EFD14441F9CF /* CarbonShortcut.swift in Sources */,
+				834C123A5B9C8CE7917A197F /* Decoder.mlpackage in Sources */,
+				7EDF78D5F8CFE88C3CBBC60C /* DictationPanel.swift in Sources */,
+				27B0396F4B7DAB41A31E39C9 /* Encoder.mlpackage in Sources */,
+				74E8F949299A659B9845EBBB /* GlobalShortcut.swift in Sources */,
+				F4C7567487BB4D5487492ECF /* LibraryViews.swift in Sources */,
+				2CE94AED6721F3B4C61F77B6 /* Meetings.swift in Sources */,
+				0A8EDBB343C05F5747380B87 /* MicrophoneDevice.swift in Sources */,
+				F98BA889272A44B61A12FC61 /* MicrophonePicker.swift in Sources */,
+				E8EB34D849F297270FE047E3 /* PasteDelivery.swift in Sources */,
+				1C8D792302A4B4B9F95E3D0B /* Preferences.swift in Sources */,
+				DE2ABB68D2B67E6065240B25 /* Recorder.swift in Sources */,
+				436BC1EABC15320A7B014676 /* ShortcutChord.swift in Sources */,
+				424E09876D5D9973802ABBCB /* ShortcutRecorder.swift in Sources */,
+				3FE6C0BDB57826ED13C7C359 /* ShortcutSettingsView.swift in Sources */,
+				F97D304FC66D2FFA1BCEB44F /* Studio.swift in Sources */,
+				428748B5D6767F74A1DE4FAE /* TextTools.swift in Sources */,
+				CBD7E99699BF6CB407726A47 /* TranscriptFormat.swift in Sources */,
+				E3FB22765E86B2D7C7C4FABF /* TranscriptHistory.swift in Sources */,
+				8126BEFAE4BA0F039E31313F /* Waveform.swift in Sources */,
+				22DC5AAA60755559576FDC6C /* Whistle.swift in Sources */,
+				E778B6F2EEF75947AF619C30 /* Workspace.swift in Sources */,
+				6A9DA70649A8FB40671DEF27 /* WritingSheet.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		152475F0EC89316EFB050FC7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		571058891A7C5950A3ABE875 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Beebo.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				COREML_CODEGEN_LANGUAGE = None;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2026 Digital Disconnections LTD";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Beebo transcribes speech on this Mac when you start dictation.";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.digitaldisconnections.beebo;
+				SDKROOT = macosx;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		724B22E4FEBB8170B2648F7C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Beebo.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				COREML_CODEGEN_LANGUAGE = None;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2026 Digital Disconnections LTD";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Beebo transcribes speech on this Mac when you start dictation.";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.digitaldisconnections.beebo;
+				SDKROOT = macosx;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		8D6E038B5A077328840B73A0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		17DE5BE763C38DDA5E2DE744 /* Build configuration list for PBXNativeTarget "Beebo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				571058891A7C5950A3ABE875 /* Debug */,
+				724B22E4FEBB8170B2648F7C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F2749E9911385CCFCA81AC8B /* Build configuration list for PBXProject "Beebo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8D6E038B5A077328840B73A0 /* Debug */,
+				152475F0EC89316EFB050FC7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = EA0EB463DD6199B0402FE785 /* Project object */;
+}
