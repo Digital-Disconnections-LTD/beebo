@@ -55,7 +55,7 @@ struct MemoryChecks {
     }
 
     private static func wait(while condition: () -> Bool) async throws {
-        let deadline = ContinuousClock.now + .seconds(180)
+        let deadline = ContinuousClock.now + .seconds(600)
         while condition() {
             guard ContinuousClock.now < deadline else { throw WhistleError("Session timed out.") }
             try await Task.sleep(for: .milliseconds(5))
@@ -64,7 +64,10 @@ struct MemoryChecks {
 
     static func main() async throws {
         let args = CommandLine.arguments
-        guard args.count == 3 else { throw WhistleError("Use MemoryChecks RESOURCES ENGLISH_WAV") }
+        let meeting = args.count == 4 && args.last == "--meeting-hour"
+        guard args.count == 3 || meeting else {
+            throw WhistleError("Use MemoryChecks RESOURCES ENGLISH_WAV [--meeting-hour]")
+        }
         let fixture = try WhistleAudio.read(URL(fileURLWithPath: args[2]))
         guard fixture.count <= 67200 else { throw WhistleError("Expected 4.18 second English fixture.") }
         let period = fixture + [Float](repeating: 0, count: 80000 - fixture.count)
@@ -83,12 +86,12 @@ struct MemoryChecks {
             let expected = quiet ? 0 : repeats
             let previous = completions
             recorder.clearDraft()
-            recorder.begin(input: stream(pcm, repeats: repeats), previews: false)
+            recorder.begin(input: stream(pcm, repeats: repeats), previews: false, captionsOnly: meeting)
             try await wait { recorder.isBusy || recorder.isRecording }
             if let error = recorder.error { throw WhistleError(error) }
             let cues = recorder.cues
             guard completions == previous + 1, recorder.elapsed == Double(repeats * 5),
-                  cues.count == expected, recorder.text == cues.map(\.text).joined(separator: " "),
+                  cues.count == expected, recorder.text == (meeting ? "" : cues.map(\.text).joined(separator: " ")),
                   cues.enumerated().allSatisfy({ index, cue in
                       cue.text.localizedCaseInsensitiveContains("dinner") &&
                       cue.start >= Double(index * 5) - 0.25 && cue.start < cue.end &&
@@ -103,8 +106,9 @@ struct MemoryChecks {
         try await run(3)
         try report("Warm 15s")
         let start = ContinuousClock.now
-        try await run(66)
-        try report("330s, 66/66 cues in \(start.duration(to: .now))")
+        let periods = meeting ? 720 : 66
+        try await run(periods)
+        try report("\(periods * 5)s, \(recorder.cues.count)/\(periods) cues in \(start.duration(to: .now))")
 
         var samples = [Double]()
         for pass in 1...10 {

@@ -147,18 +147,19 @@ struct ShortcutChecks {
         precondition(registration.active == nil && f5.active == .f5)
         reloaded.stop()
         print("Passed chord validation, clashes, persistence, retry, overlap, stale callbacks and restoration.")
-        if CommandLine.arguments.contains("--carbon") { try checkCarbon() }
+        if CommandLine.arguments.contains("--carbon") { try checkCarbon(useDefaults: false) }
+        if CommandLine.arguments.contains("--standard-keys") { try checkCarbon(useDefaults: true) }
     }
 
-    // Two uncommon chords exercise dispatch without taking over the user's F5 key.
-    private static func checkCarbon() throws {
+    // Temporary F5 and Control–Option–Space registration is opt-in. Events stay app-local.
+    private static func checkCarbon(useDefaults: Bool) throws {
         _ = NSApplication.shared
         let first = CarbonShortcut()
         let second = CarbonShortcut()
         defer { first.unregister(); second.unregister() }
         let flags: NSEvent.ModifierFlags = [.control, .option, .command, .shift]
-        let a = ShortcutChord(keyCode: UInt16(kVK_F18), flags: flags)!
-        let b = ShortcutChord(keyCode: UInt16(kVK_F19), flags: flags)!
+        let a = useDefaults ? .f5 : ShortcutChord(keyCode: UInt16(kVK_F18), flags: flags)!
+        let b = useDefaults ? .standard : ShortcutChord(keyCode: UInt16(kVK_F19), flags: flags)!
         var events: [String] = []
         try first.register(a) { events.append("A \($0)") }
         try second.register(b) { events.append("B \($0)") }

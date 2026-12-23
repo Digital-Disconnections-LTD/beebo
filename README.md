@@ -53,6 +53,10 @@ We launched the notarized ZIP on an M1 Ultra and imported two synthetic clips th
 
 The engine stress test processed 330 seconds of repeated synthetic English in 12.73 seconds, with 66 of 66 expected cues. Its process peaked at 111 MiB of physical memory. That run used the packaged model without UI or live previews. Memory varies with device, system caches and workload. We also tested cancellation, immediate restart, 20 model reloads, silence, resampling, shortcut conflicts and isolated clipboard delivery. Physical microphone routing, Apple’s top-row key, cross-app Paste and Intel execution still need hands-on testing. Screenshots use synthetic speech.
 
+**Hour-long meeting test.** Both runs produced all 720 expected timecoded segments from an hour of repeated, silence-padded English. They took 90.57 and 89.03 seconds. The two test processes peaked at 112.38 and 114.25 MiB of physical memory, then measured 33.95 and 34.33 MiB after the hour. This checks buffering, timing and draft isolation on the M1 Ultra. It does not measure conversational word error rate, speaker overlap or microphone use.
+
+We also registered bare F5 and Control–Option–Space together with the Mac hotkey service. We verified collision handling and dispatched test events inside the test process. The microphone key on a particular keyboard may send a different system action.
+
 ## Build and test
 
 Open **Beebo.xcodeproj** in Xcode and select your own signing team, or use the local build script. The project includes the model. No package manager is required. The release was built with Xcode 27.3 and Swift 6.
@@ -73,6 +77,14 @@ xcrun swiftc -swift-version 6 -O -target "$(uname -m)-apple-macosx15.0" \
   Engine/{Recorder,Whistle,Audio}.swift App/Devices/*.swift App/Export/*.swift \
   Tests/MemoryChecks.swift -o .build/MemoryChecks
 .build/MemoryChecks .build/Build/Products/Release/Beebo.app/Contents/Resources .build/qa/en.wav
+```
+
+Append `--meeting-hour` to the MemoryChecks invocation for the one-hour caption test. To exercise the standard shortcuts, quit Beebo first and run the commands below. The test registers and immediately releases the two combinations. It sends no system keystrokes.
+
+```sh
+xcrun swiftc -swift-version 6 -O -target "$(uname -m)-apple-macosx15.0" \
+  App/Shortcuts/*.swift Tests/ShortcutChecks.swift -o .build/ShortcutChecks
+.build/ShortcutChecks --standard-keys
 ```
 
 Run `xcodegen generate` after changing project.yml. Read [NOTICE](NOTICE) for attribution to Cactus Compute, mrfakename and contributors. The source and bundled model are distributed under [Apache 2.0](LICENSE).
