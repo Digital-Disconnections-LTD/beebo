@@ -1,19 +1,20 @@
 <div align="center">
-  <img src="Docs/Beebo.png" width="185" alt="Beebo, a little microphone bee with yellow headphones">
+  <img src="Docs/Beebo.png" width="185" alt="Beebo in black sunglasses and a high collar with an orange sound wave patch">
   <h1>Beebo</h1>
-  <p><strong>Private dictation and meeting transcripts on your Mac.</strong><br>
-  One tiny speech model. No account, subscriptions, or usage caps.</p>
+  <p><strong>18.7 MB for the whole Mac download, speech model included.</strong><br>
+  Dictate and transcribe meetings offline from the first launch.<br>
+  Free and open source. No account, subscriptions, or usage caps.</p>
   <p><a href="https://github.com/Digital-Disconnections-LTD/beebo/releases/latest/download/Beebo-1.0-macOS-universal.zip"><b>Download Beebo for Mac</b></a> &nbsp; · &nbsp;
-  <a href="https://github.com/Digital-Disconnections-LTD/beebo/releases/tag/v1.0">Release notes</a> &nbsp; · &nbsp;
+  <a href="https://github.com/Digital-Disconnections-LTD/beebo/releases/tag/v1.0-build.2">Release notes</a> &nbsp; · &nbsp;
   <a href="PRIVACY.md">Privacy</a> &nbsp; · &nbsp;
   <a href="SUPPORT.md">Help</a></p>
-  <p><sub>macOS 15+ &nbsp; · &nbsp; Apple silicon + Intel &nbsp; · &nbsp; 17.9 MB ZIP including Whistle &nbsp; · &nbsp; Apple notarized</sub></p>
+  <p><sub>macOS 15+ &nbsp; · &nbsp; Apple silicon + Intel &nbsp; · &nbsp; Apple notarized</sub></p>
   <img src="Docs/Beebo-Mac.png" width="920" alt="Beebo editor with English and Spanish test speech transcribed on a Mac">
 </div>
 
 ## Start talking
 
-1. Unzip the [signed download](https://github.com/Digital-Disconnections-LTD/beebo/releases/tag/v1.0), move Beebo to Applications and open it.
+1. Unzip the [signed download](https://github.com/Digital-Disconnections-LTD/beebo/releases/tag/v1.0-build.2), move Beebo to Applications and open it.
 2. Press **⌃⌥Space** or click the microphone. Allow microphone access, then speak. Press again to finish. The live preview can change as the last words settle.
 3. Edit or copy your text. In **Settings**, choose hold-to-talk, a different shortcut, optional **F5**, or automatic copying. On Apple keyboards the microphone key may require **Fn/Globe–F5**.
 
@@ -49,7 +50,7 @@ English and Spanish are our test languages. The model also supports German, Fren
 
 ### What we tested
 
-We launched the notarized ZIP on an M1 Ultra and imported two synthetic clips through the Mac file picker. English matched the sample. Spanish substituted “viajes” for “llegues”. These examples exercise the application and are too small to measure accuracy. The [upstream evaluation](https://github.com/Digital-Disconnections-LTD/whistle-coreml#english-and-spanish-results) uses a larger set of short read-aloud clips.
+We launched the original 1.0 (1) notarized ZIP on an M1 Ultra and imported two synthetic clips through the Mac file picker. English matched the sample. Spanish substituted “viajes” for “llegues”. These examples exercise the application and are too small to measure accuracy. The [upstream evaluation](https://github.com/Digital-Disconnections-LTD/whistle-coreml#english-and-spanish-results) uses a larger set of short read-aloud clips.
 
 The engine stress test processed 330 seconds of repeated synthetic English in 12.73 seconds, with 66 of 66 expected cues. Its process peaked at 111 MiB of physical memory. That run used the packaged model without UI or live previews. Memory varies with device, system caches and workload. We also tested cancellation, immediate restart, 20 model reloads, silence, resampling, shortcut conflicts and isolated clipboard delivery. Physical microphone routing, Apple’s top-row key, cross-app Paste and Intel execution still need hands-on testing. Screenshots use synthetic speech.
 
